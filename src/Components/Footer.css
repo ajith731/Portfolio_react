@@ -1,0 +1,29 @@
+.footer {
+  background-color: #e44206fe; /* blue color */
+  color: white;
+  text-align: center;
+width: 100%; 
+pad: 20px 0; 
+ margin: 0;
+}
+
+.footer p {
+  margin: 0;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #93c5fd;
+}

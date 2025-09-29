@@ -1,0 +1,13 @@
+#bg1 {
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  background-image: url("https://c4.wallpaperflare.com/wallpaper/975/421/110/windows-10-black-4k-8k-wallpaper-preview.jpg");
+  background-size: cover;       /* cover whole div */
+  background-position: center;  /* center image */
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;      /* vertical center */
+  align-items: center;          /* horizontal center */
+  text-align: center;
+}
